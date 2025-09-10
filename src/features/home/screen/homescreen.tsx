@@ -4,7 +4,7 @@ import AboutSection from "../components/AboutSection";
 //import JoinUs from "../components/JoinUsSection";
 import Venues from "../components/Venues";
 import Chalets from "../components/Chalets";
-import Footer from "../../../components/footer";
+import Footer from "../../../components/Footer";
 
 
 export default function Home(){
